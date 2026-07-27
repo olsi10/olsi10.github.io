@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://olsi10.github.io/sitemap-index.xml
+Host: https://olsi10.github.io
