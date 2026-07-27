@@ -27,8 +27,8 @@ module.exports = {
     mapping: "pathname",
     strict: "0",
     reactionsEnabled: "1",
-    inputPosition: "bottom",
-    lang: "en",
+    inputPosition: "top",
+    lang: "ko",
   },
   adsense: {
     client: "",
